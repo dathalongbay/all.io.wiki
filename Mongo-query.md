@@ -1,0 +1,1 @@
+### db.getCollection('ProductOrderTransaction').find({lucky_number:{$nin:[0,1]}})
