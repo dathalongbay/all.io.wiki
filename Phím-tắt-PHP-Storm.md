@@ -5,3 +5,6 @@
 ### CTRL + SHIFT + F : Tìm kiếm trong toàn dự án
 ### CTRL + SHIFT + R : Tìm kiếm và thay thế chuỗi trong toàn dự án
 ### CTRL + D : Nhân đôi dòng hiện tại 
+### CTRL + ALT + S : Mở nhanh phần cấu hình trong PHP STORM
+
+
