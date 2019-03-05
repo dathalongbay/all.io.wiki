@@ -8,6 +8,6 @@
 ### CTRL + D : Chọn 2 file bằng cách giữ phím CTRL . Sau đó nhấn CTRL + D để compare 2 file đó
 ### CTRL + ALT + S : Mở nhanh phần cấu hình trong PHP STORM
 ### SHIFT + F6 : Rename file được chọn
-![](https://dathalongbay.github.io/all.io/giadung_900x900.png)
+![](https://dathalongbay.github.io/all.io/Untitled.png)
 
 
